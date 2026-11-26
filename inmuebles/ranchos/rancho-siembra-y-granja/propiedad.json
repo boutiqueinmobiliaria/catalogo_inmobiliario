@@ -1,0 +1,19 @@
+{
+  "nombre": "Rancho con 27 ha de siembra y granja",
+  "disponibilidad": "disponible",
+  "precio": 25000000,
+  "ubicacion": "",
+  "lat": null,
+  "lng": null,
+  "superficies": [
+    {"concepto": "Siembra", "ha": 27},
+    {"concepto": "Granja", "ha": 5}
+  ],
+  "superficie_total_ha": null,
+  "descripcion": "Rancho con 27 hectáreas de siembra y 5 hectáreas de granja. Cuenta con pozo de 4 pulgadas.",
+  "caracteristicas": ["27 hectáreas de siembra", "5 hectáreas de granja", "Pozo de 4 pulgadas"],
+  "servicios": ["Pozo de 4 pulgadas"],
+  "acceso": "",
+  "videos": ["videos/recorrido-01.mp4","videos/recorrido-02.mp4","videos/recorrido-03.mp4","videos/recorrido-04.mp4","videos/recorrido-05.mp4","videos/recorrido-06.mp4","videos/recorrido-07.mp4"],
+  "plano": ""
+}
